@@ -32,11 +32,6 @@ python -m http.server 8080
 仓库不含打包产物。构建脚本见 `.workbuddy/export_win64.js`（依赖 TyranoBuilder 本体内建打包链），
 运行后于 `../TyranoBuilder/export/win64_*/` 生成可双击运行的 `.exe`，资源全部打入 `app.asar`。
 
-## 免责声明
-
-本作为非商业同人二次创作，仅供粉丝交流学习。**《FINAL FANTASY》系列角色、剧情、美术、音乐等版权
-均归 Square Enix 所有**。相关素材仅用于同人创作，不代表官方立场。如权利人提出异议，将立即下架相关资源。
-
 ## 许可
 
-剧本文本与定制化代码（`.ks` / 自定义 CSS / JS）以本项目为准；第三方素材版权归原权利人所有。
+剧本文本与定制化代码（`.ks` / 自定义 CSS / JS）以本项目为准。
